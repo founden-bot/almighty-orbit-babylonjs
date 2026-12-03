@@ -29,6 +29,13 @@ Open the local Vite URL in your browser:
 
 Almighty Studio starts with a 3-credit free trial ($0 bank check, no subscription), or you can grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
 
+## Same sample in other engines
+
+- **three.js + Vite:** [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs) ([guide](https://almighty.you/mixamo-three-js))
+- **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+- **Godot 4:** [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot) ([guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Unity & Unreal Engine 5:** [Unity FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unity) and [Unreal Engine 5 FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unreal-engine)
+
 ## License
 
 MIT. Orbit and the project scripts are original works by Almighty (O-mega Enterprise, Inc.), free to use, modify, and share in your own games and tools.
