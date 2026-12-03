@@ -1,0 +1,34 @@
+# Orbit: Animated GLB Character in Babylon.js + Vite
+
+A minimal, runnable **Babylon.js 9 + Vite** starter project loading a skinned, multi-clip glTF/GLB character (`public/models/orbit.glb`) with `ImportMeshAsync`, `AnimationGroup` clip switching (`Idle` and `Wave`), auto-framed `ArcRotateCamera`, and keyboard controls (`1`, `2`, `Space`).
+
+## Quick start
+
+```bash
+npm install
+npm run verify
+npm run dev
+```
+
+Open the local Vite URL in your browser:
+- Drag to orbit, scroll to zoom
+- Click **Idle** / **Wave** (or press `1` / `2`) to switch `AnimationGroup` clips
+- Click **Pause** (or press `Space`) to pause or resume playback
+
+## What is inside
+
+- `public/models/orbit.glb` - MIT-licensed 9-bone animated character with `Idle` and `Wave` clips
+- `src/main.js` - Babylon.js `Engine`, `Scene`, `ArcRotateCamera`, `ImportMeshAsync`, bounding-box framing, and `AnimationGroup` switching
+- `tools/verify-glb.mjs` - Offline GLB binary check verifying the skeleton and expected clip names
+
+## Drop in your own Mixamo or custom 3D character
+
+1. Generate a textured 3D character from a text prompt or concept art in [Almighty Studio](https://almighty.you/?from=babylon&utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) and download it as **plain GLB**, **Draco Compact GLB**, or **Mixamo-ready FBX with embedded textures**.
+2. Rig and animate the FBX in Mixamo, then merge the character and animation FBXs into a single GLB locally in your browser with [Almighty Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (free, no signup, no file upload).
+3. Replace `public/models/orbit.glb` with your exported GLB, or inspect/compress it first in [Almighty Free 3D Tools](https://almighty.you/tools?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit).
+
+Almighty Studio starts with a 3-credit free trial ($0 bank check, no subscription), or you can grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
+
+## License
+
+MIT. Orbit and the project scripts are original works by Almighty (O-mega Enterprise, Inc.), free to use, modify, and share in your own games and tools.
