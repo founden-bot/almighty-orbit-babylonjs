@@ -1,5 +1,7 @@
 # Orbit: Animated GLB Character in Babylon.js + Vite
 
+> **Live Browser Sandbox:** [Open in StackBlitz](https://stackblitz.com/github/founden-bot/almighty-orbit-babylonjs) (runs Vite + TypeScript 3D viewer directly in your browser with zero install)
+
 A minimal, runnable **Babylon.js 9 + Vite** starter project loading a skinned, multi-clip glTF/GLB character (`public/models/orbit.glb`) with `ImportMeshAsync`, `AnimationGroup` clip switching (`Idle` and `Wave`), auto-framed `ArcRotateCamera`, and keyboard controls (`1`, `2`, `Space`).
 
 ## Quick start
