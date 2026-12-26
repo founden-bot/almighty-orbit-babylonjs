@@ -29,7 +29,7 @@ Open the local Vite URL in your browser:
 2. Rig and animate the FBX in Mixamo, then merge the character and animation FBXs into a single GLB locally in your browser with [Almighty Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (free, no signup, no file upload).
 3. Replace `public/models/orbit.glb` with your exported GLB, or inspect/compress it first in [Almighty Free 3D Tools](https://almighty.you/tools?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit).
 
-Almighty Studio starts with a 3-credit free trial ($0 bank check, no subscription), or you can grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (10 credits, 6 models, one-time purchase, prepaid cards accepted, credits never expire).
+Generate a textured 3D model with no signup for **$2 only if you keep it** ([Photo to 3D](https://almighty.you/photo-to-3d-model?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit)), a rigged animated character for **$5** (or 4 for $15 / 10 for $30 at [Game Characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit)), or grab the [$5 Starter pack](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=babylon-orbit) (3 models, one-time purchase, credits never expire).
 
 ## Same sample in other engines
 
@@ -129,7 +129,7 @@ Generate rigged GLB characters, textured props, or animated quadrupeds for Babyl
 - **Rigged 65-bone animated GLB character ($5, 10 moves, 1 free redo):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs)
 - **Text or photo to textured Web GLB ($2 Look-First):** [almighty.you/ai-3d-model-generator](https://almighty.you/ai-3d-model-generator?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs)
 - **AI PBR texturing ($2) & AI Animal/Creature Rigging ($2):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs) | [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs)
-- **Repeat-maker credit packs:** [$5 for 6 models / $15 for 20 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs#packs).
+- **Repeat-maker credit packs:** [$5 for 3 models / $15 for 10 models / $50 for 35 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_babylonjs#packs) (credits never expire).
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
